@@ -16,6 +16,12 @@ public class TestJUnit {
 		System.out.println("JUnit 4");
 		org.junit.Assert.assertTrue(true);
 	}
+
+	@org.junit.Test
+	public void junit4TestNew() {
+		System.out.println("JUnit 4");
+		org.junit.Assert.assertTrue(true);
+	}
 	
 	@org.junit.jupiter.api.Test
 	public void junit5Test() {
